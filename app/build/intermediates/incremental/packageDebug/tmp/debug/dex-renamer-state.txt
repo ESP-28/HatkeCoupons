@@ -1,0 +1,4 @@
+#Sun Jun 14 05:02:10 IST 2026
+base.0=/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/build/intermediates/dex/debug/minifyDebugWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

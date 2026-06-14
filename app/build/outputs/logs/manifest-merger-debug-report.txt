@@ -1,0 +1,591 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:2:1-68:12
+INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:2:1-68:12
+INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:2:1-68:12
+INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:2:1-68:12
+MERGED from [androidx.databinding:viewbinding:8.7.3] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/324d183465c1fe3c035cda2c797083ac/transformed/jetified-viewbinding-8.7.3/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.leakcanary:leakcanary-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/e11d0b64331e5c4c35675f25cee942ec/transformed/jetified-leakcanary-android-2.14/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/0fff01e2ff07e18322395b1ac52e21db/transformed/jetified-datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-android:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9212627f5595f2ae3d35c733ed7a9995/transformed/jetified-datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/5c7edc505d4d221353066ee49a5d5e2f/transformed/jetified-datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8beac5d8e19ed12983d5e77bbbde7b4b/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/094902c091702287a56085cb0f2582fc/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [com.airbnb.android:lottie:6.4.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f75aa84ff5b162defb4224bccfb0e01e/transformed/jetified-lottie-6.4.1/AndroidManifest.xml:2:1-9:12
+MERGED from [io.coil-kt:coil:2.7.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/c1c08ea83f3d8aeddacf199d033b004d/transformed/jetified-coil-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4d978747b3282ee71232871be2f37aee/transformed/jetified-coil-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/fa602f888a8793ebd5d4f849a112165d/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f877e7dbb027a204e520ff4037e76ecf/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.dagger:hilt-android:2.51.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f4ce249e039d18947468022f214b73cb/transformed/jetified-hilt-android-2.51.1/AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/053eaceb815ef4e0111ec99d620e2fef/transformed/recyclerview-1.3.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/eaf43ec33919c510664011dd6531117f/transformed/jetified-viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.8.2] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/b8d5bd845e1c3e15d2dc07f2e3eefa62/transformed/fragment-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment-ktx:1.8.2] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/87c93e13641195c4c9a5c4f49066bf03/transformed/jetified-fragment-ktx-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/240aaaba7fbe9da9b5485821ae3c7ba4/transformed/jetified-activity-1.9.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/681f8e240acdb3e9b6b36f3654c210f1/transformed/jetified-activity-ktx-1.9.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/564c0bd291b4ac6ca27c5dbf4d76d259/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.8.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/1868ffe4bd2048397e2d5851664128db/transformed/browser-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/141a614b228340a32e7d65b3bfda2fb4/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/94428b53f632f6303e2c9ff8d41b1ccb/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/b52a88739546415902e07cf42524bd50/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8cd47cd1d023a4ee2296e2b96ad841ec/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/e3434553d7904ad5e732a60781355397/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/cd3a0219eaf0fd56c295af6428e7c27d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/ae4540546a1a22a9cd81f925136639e4/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/5d73c48fc4033e98d7cc41b2b60310b6/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/397360429476ea094019926653308616/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45dbc3be2b96f6007b4c60f9c7ae319d/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/39f7282dc6eb9642562acdd2546c44cb/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/628e2560ca534fa7c1a1b2fcf8abcb97/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/86a6ebec170cce16ec85a8a935114c00/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/fb9ce16ab6fa71bd44edd34905d22873/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4019d5daabf2bc6753f5f00042ef0735/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/481182a477104c6fd7f0da64322500dc/transformed/lifecycle-viewmodel-2.8.4/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/199b1cab3b0f682b37032e8def81e335/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/93a1ef58c97bfc1574151aaac11ccf2e/transformed/lifecycle-livedata-core-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9df6d25432a1c9162816ce44a81737a0/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/38260fad53ef2368ab6dd1b715c45000/transformed/lifecycle-livedata-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f62158b78d407d0ed456a443a06dce72/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8d4caa97d6c76e666523b44cbc5047f4/transformed/jetified-lifecycle-livedata-core-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/25c53b1b7b2848707b3b0c6b43cc0db4/transformed/jetified-lifecycle-livedata-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4bf9d9448583c5e6de880d4d620fe04f/transformed/jetified-lifecycle-viewmodel-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/2b48eb238f53edb1c694641f501550fc/transformed/jetified-lifecycle-service-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/ee1891413a11b1698e249a135cc92f91/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4ac4b8006ac2a9112b0d2df414abb14e/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/fea587753edf60a6ab7deebe701f8bab/transformed/jetified-core-splashscreen-1.0.1/AndroidManifest.xml:17:1-24:12
+MERGED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:17:1-105:12
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84b4f2a023b73161a6157f28e6dda312/transformed/jetified-leakcanary-object-watcher-android-2.14/AndroidManifest.xml:2:1-15:12
+MERGED from [com.squareup.leakcanary:plumber-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84916b0e200c6e455754fc0c7bd12dfb/transformed/jetified-plumber-android-2.14/AndroidManifest.xml:2:1-15:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/d26cf172e18f3da2acc2d7680fd9910f/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-androidx:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/40bcf42dca412ec5701199b82101b34c/transformed/jetified-leakcanary-object-watcher-android-androidx-2.14/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-support-fragments:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/17d27f363087dd7fa41a5bec45e2927f/transformed/jetified-leakcanary-object-watcher-android-support-fragments-2.14/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/bc23bac0a8346da1a084123c2b22f756/transformed/jetified-leakcanary-object-watcher-android-core-2.14/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.leakcanary:plumber-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/196ba63cbe44aa08c2762ea97e67b005/transformed/jetified-plumber-android-core-2.14/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.leakcanary:leakcanary-android-utils:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/71eba5830e39187022cdddc1d5160cf6/transformed/jetified-leakcanary-android-utils-2.14/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.curtains:curtains:1.2.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/1db452964ce822ae852acc86bdfc9b12/transformed/jetified-curtains-1.2.4/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/d68569e18b5134766d60544be9cabe50/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/0e78eb01fe26c7dc98dcf9774f71e7d4/transformed/localbroadcastmanager-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/5f327894d4c0be4d55c88838c4acf3a4/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/95ccdb0a38c6a9b03baddef815af1b53/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f45a161cf6d209037342c631078d86cf/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/cfc78c14aa47da6fa8237b8ef69bf5b8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4c4e23f113a116fffd3245665ba0702a/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8453a6c4de9b3b286a7bbaf7b2b1e62a/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a044b6946e81c5bea46f9abbfaf15328/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/1d5fa316b8c5ee72fd447502996ba4a4/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/99cb560e9968ac1daa5a00a799e26459/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.51.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/59d53f57ae18ea904da39ff32da76668/transformed/jetified-dagger-lint-aar-2.51.1/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:6:5-67
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:6:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:7:22-76
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:10:5-78
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:10:22-75
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:13:5-77
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:13:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:14:5-89
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:14:22-86
+uses-permission#android.permission.VIBRATE
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:17:5-66
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:17:22-63
+application
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:21:5-66:19
+INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:21:5-66:19
+MERGED from [com.google.android.material:material:1.12.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8beac5d8e19ed12983d5e77bbbde7b4b/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8beac5d8e19ed12983d5e77bbbde7b4b/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/094902c091702287a56085cb0f2582fc/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/094902c091702287a56085cb0f2582fc/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [com.airbnb.android:lottie:6.4.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f75aa84ff5b162defb4224bccfb0e01e/transformed/jetified-lottie-6.4.1/AndroidManifest.xml:7:5-20
+MERGED from [com.airbnb.android:lottie:6.4.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f75aa84ff5b162defb4224bccfb0e01e/transformed/jetified-lottie-6.4.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9df6d25432a1c9162816ce44a81737a0/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9df6d25432a1c9162816ce44a81737a0/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:23:5-33:19
+MERGED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:31:5-103:19
+MERGED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:31:5-103:19
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84b4f2a023b73161a6157f28e6dda312/transformed/jetified-leakcanary-object-watcher-android-2.14/AndroidManifest.xml:7:5-13:19
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84b4f2a023b73161a6157f28e6dda312/transformed/jetified-leakcanary-object-watcher-android-2.14/AndroidManifest.xml:7:5-13:19
+MERGED from [com.squareup.leakcanary:plumber-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84916b0e200c6e455754fc0c7bd12dfb/transformed/jetified-plumber-android-2.14/AndroidManifest.xml:7:5-13:19
+MERGED from [com.squareup.leakcanary:plumber-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84916b0e200c6e455754fc0c7bd12dfb/transformed/jetified-plumber-android-2.14/AndroidManifest.xml:7:5-13:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f45a161cf6d209037342c631078d86cf/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f45a161cf6d209037342c631078d86cf/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/cfc78c14aa47da6fa8237b8ef69bf5b8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/cfc78c14aa47da6fa8237b8ef69bf5b8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:29:9-35
+	android:label
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:26:9-41
+	android:hardwareAccelerated
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:24:9-43
+	android:roundIcon
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:28:9-54
+	tools:targetApi
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:32:9-29
+	android:icon
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:25:9-43
+	android:allowBackup
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:23:9-35
+	android:theme
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:30:9-50
+	android:networkSecurityConfig
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:27:9-69
+	android:usesCleartextTraffic
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:31:9-45
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:22:9-40
+activity#com.buyhatke.coupons.presentation.home.HomeActivity
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:34:9-43:20
+	android:windowSoftInputMode
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:38:13-55
+	android:exported
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:36:13-36
+	android:theme
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:37:13-61
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:35:13-59
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:39:13-42:29
+action#android.intent.action.MAIN
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:40:17-69
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:40:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:41:17-77
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:41:27-74
+activity#com.buyhatke.coupons.presentation.browser.BrowserActivity
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:45:9-49:58
+	android:hardwareAccelerated
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:48:13-47
+	android:windowSoftInputMode
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:49:13-55
+	android:exported
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:47:13-37
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:46:13-65
+service#com.buyhatke.coupons.presentation.overlay.FloatingBubbleService
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:51:9-59:19
+	android:exported
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:53:13-37
+	android:stopWithTask
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:55:13-41
+	android:foregroundServiceType
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:54:13-55
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:52:13-71
+property#android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:56:13-58:73
+	android:value
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:58:17-70
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:57:17-76
+service#androidx.browser.customtabs.CustomTabsService
+ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:62:9-64:40
+	android:exported
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:64:13-37
+	android:name
+		ADDED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml:63:13-73
+uses-sdk
+INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml
+INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.7.3] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/324d183465c1fe3c035cda2c797083ac/transformed/jetified-viewbinding-8.7.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.7.3] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/324d183465c1fe3c035cda2c797083ac/transformed/jetified-viewbinding-8.7.3/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/e11d0b64331e5c4c35675f25cee942ec/transformed/jetified-leakcanary-android-2.14/AndroidManifest.xml:20:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/e11d0b64331e5c4c35675f25cee942ec/transformed/jetified-leakcanary-android-2.14/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/0fff01e2ff07e18322395b1ac52e21db/transformed/jetified-datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/0fff01e2ff07e18322395b1ac52e21db/transformed/jetified-datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9212627f5595f2ae3d35c733ed7a9995/transformed/jetified-datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9212627f5595f2ae3d35c733ed7a9995/transformed/jetified-datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/5c7edc505d4d221353066ee49a5d5e2f/transformed/jetified-datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/5c7edc505d4d221353066ee49a5d5e2f/transformed/jetified-datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8beac5d8e19ed12983d5e77bbbde7b4b/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8beac5d8e19ed12983d5e77bbbde7b4b/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/094902c091702287a56085cb0f2582fc/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/094902c091702287a56085cb0f2582fc/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [com.airbnb.android:lottie:6.4.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f75aa84ff5b162defb4224bccfb0e01e/transformed/jetified-lottie-6.4.1/AndroidManifest.xml:5:5-44
+MERGED from [com.airbnb.android:lottie:6.4.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f75aa84ff5b162defb4224bccfb0e01e/transformed/jetified-lottie-6.4.1/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/c1c08ea83f3d8aeddacf199d033b004d/transformed/jetified-coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/c1c08ea83f3d8aeddacf199d033b004d/transformed/jetified-coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4d978747b3282ee71232871be2f37aee/transformed/jetified-coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4d978747b3282ee71232871be2f37aee/transformed/jetified-coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/fa602f888a8793ebd5d4f849a112165d/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/fa602f888a8793ebd5d4f849a112165d/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f877e7dbb027a204e520ff4037e76ecf/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f877e7dbb027a204e520ff4037e76ecf/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.dagger:hilt-android:2.51.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f4ce249e039d18947468022f214b73cb/transformed/jetified-hilt-android-2.51.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.51.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f4ce249e039d18947468022f214b73cb/transformed/jetified-hilt-android-2.51.1/AndroidManifest.xml:18:3-42
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/053eaceb815ef4e0111ec99d620e2fef/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/053eaceb815ef4e0111ec99d620e2fef/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/eaf43ec33919c510664011dd6531117f/transformed/jetified-viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/eaf43ec33919c510664011dd6531117f/transformed/jetified-viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.2] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/b8d5bd845e1c3e15d2dc07f2e3eefa62/transformed/fragment-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.2] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/b8d5bd845e1c3e15d2dc07f2e3eefa62/transformed/fragment-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.2] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/87c93e13641195c4c9a5c4f49066bf03/transformed/jetified-fragment-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.2] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/87c93e13641195c4c9a5c4f49066bf03/transformed/jetified-fragment-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/240aaaba7fbe9da9b5485821ae3c7ba4/transformed/jetified-activity-1.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/240aaaba7fbe9da9b5485821ae3c7ba4/transformed/jetified-activity-1.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/681f8e240acdb3e9b6b36f3654c210f1/transformed/jetified-activity-ktx-1.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/681f8e240acdb3e9b6b36f3654c210f1/transformed/jetified-activity-ktx-1.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/564c0bd291b4ac6ca27c5dbf4d76d259/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/564c0bd291b4ac6ca27c5dbf4d76d259/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.8.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/1868ffe4bd2048397e2d5851664128db/transformed/browser-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.browser:browser:1.8.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/1868ffe4bd2048397e2d5851664128db/transformed/browser-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/141a614b228340a32e7d65b3bfda2fb4/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/141a614b228340a32e7d65b3bfda2fb4/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/94428b53f632f6303e2c9ff8d41b1ccb/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/94428b53f632f6303e2c9ff8d41b1ccb/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/b52a88739546415902e07cf42524bd50/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/b52a88739546415902e07cf42524bd50/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8cd47cd1d023a4ee2296e2b96ad841ec/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8cd47cd1d023a4ee2296e2b96ad841ec/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/e3434553d7904ad5e732a60781355397/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/e3434553d7904ad5e732a60781355397/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/cd3a0219eaf0fd56c295af6428e7c27d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/cd3a0219eaf0fd56c295af6428e7c27d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/ae4540546a1a22a9cd81f925136639e4/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/ae4540546a1a22a9cd81f925136639e4/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/5d73c48fc4033e98d7cc41b2b60310b6/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/5d73c48fc4033e98d7cc41b2b60310b6/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/397360429476ea094019926653308616/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/397360429476ea094019926653308616/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45dbc3be2b96f6007b4c60f9c7ae319d/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45dbc3be2b96f6007b4c60f9c7ae319d/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/39f7282dc6eb9642562acdd2546c44cb/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/39f7282dc6eb9642562acdd2546c44cb/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/628e2560ca534fa7c1a1b2fcf8abcb97/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/628e2560ca534fa7c1a1b2fcf8abcb97/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/86a6ebec170cce16ec85a8a935114c00/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/86a6ebec170cce16ec85a8a935114c00/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/fb9ce16ab6fa71bd44edd34905d22873/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/fb9ce16ab6fa71bd44edd34905d22873/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4019d5daabf2bc6753f5f00042ef0735/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4019d5daabf2bc6753f5f00042ef0735/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/481182a477104c6fd7f0da64322500dc/transformed/lifecycle-viewmodel-2.8.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/481182a477104c6fd7f0da64322500dc/transformed/lifecycle-viewmodel-2.8.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/199b1cab3b0f682b37032e8def81e335/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/199b1cab3b0f682b37032e8def81e335/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/93a1ef58c97bfc1574151aaac11ccf2e/transformed/lifecycle-livedata-core-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/93a1ef58c97bfc1574151aaac11ccf2e/transformed/lifecycle-livedata-core-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9df6d25432a1c9162816ce44a81737a0/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9df6d25432a1c9162816ce44a81737a0/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/38260fad53ef2368ab6dd1b715c45000/transformed/lifecycle-livedata-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/38260fad53ef2368ab6dd1b715c45000/transformed/lifecycle-livedata-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f62158b78d407d0ed456a443a06dce72/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f62158b78d407d0ed456a443a06dce72/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8d4caa97d6c76e666523b44cbc5047f4/transformed/jetified-lifecycle-livedata-core-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8d4caa97d6c76e666523b44cbc5047f4/transformed/jetified-lifecycle-livedata-core-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/25c53b1b7b2848707b3b0c6b43cc0db4/transformed/jetified-lifecycle-livedata-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/25c53b1b7b2848707b3b0c6b43cc0db4/transformed/jetified-lifecycle-livedata-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4bf9d9448583c5e6de880d4d620fe04f/transformed/jetified-lifecycle-viewmodel-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4bf9d9448583c5e6de880d4d620fe04f/transformed/jetified-lifecycle-viewmodel-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/2b48eb238f53edb1c694641f501550fc/transformed/jetified-lifecycle-service-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/2b48eb238f53edb1c694641f501550fc/transformed/jetified-lifecycle-service-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/ee1891413a11b1698e249a135cc92f91/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/ee1891413a11b1698e249a135cc92f91/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4ac4b8006ac2a9112b0d2df414abb14e/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4ac4b8006ac2a9112b0d2df414abb14e/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/fea587753edf60a6ab7deebe701f8bab/transformed/jetified-core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/fea587753edf60a6ab7deebe701f8bab/transformed/jetified-core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:20:5-22:41
+MERGED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:20:5-22:41
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84b4f2a023b73161a6157f28e6dda312/transformed/jetified-leakcanary-object-watcher-android-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84b4f2a023b73161a6157f28e6dda312/transformed/jetified-leakcanary-object-watcher-android-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:plumber-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84916b0e200c6e455754fc0c7bd12dfb/transformed/jetified-plumber-android-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:plumber-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84916b0e200c6e455754fc0c7bd12dfb/transformed/jetified-plumber-android-2.14/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/d26cf172e18f3da2acc2d7680fd9910f/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/d26cf172e18f3da2acc2d7680fd9910f/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-androidx:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/40bcf42dca412ec5701199b82101b34c/transformed/jetified-leakcanary-object-watcher-android-androidx-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-androidx:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/40bcf42dca412ec5701199b82101b34c/transformed/jetified-leakcanary-object-watcher-android-androidx-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-support-fragments:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/17d27f363087dd7fa41a5bec45e2927f/transformed/jetified-leakcanary-object-watcher-android-support-fragments-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-support-fragments:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/17d27f363087dd7fa41a5bec45e2927f/transformed/jetified-leakcanary-object-watcher-android-support-fragments-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/bc23bac0a8346da1a084123c2b22f756/transformed/jetified-leakcanary-object-watcher-android-core-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/bc23bac0a8346da1a084123c2b22f756/transformed/jetified-leakcanary-object-watcher-android-core-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:plumber-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/196ba63cbe44aa08c2762ea97e67b005/transformed/jetified-plumber-android-core-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:plumber-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/196ba63cbe44aa08c2762ea97e67b005/transformed/jetified-plumber-android-core-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-android-utils:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/71eba5830e39187022cdddc1d5160cf6/transformed/jetified-leakcanary-android-utils-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-android-utils:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/71eba5830e39187022cdddc1d5160cf6/transformed/jetified-leakcanary-android-utils-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.curtains:curtains:1.2.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/1db452964ce822ae852acc86bdfc9b12/transformed/jetified-curtains-1.2.4/AndroidManifest.xml:5:5-7:41
+MERGED from [com.squareup.curtains:curtains:1.2.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/1db452964ce822ae852acc86bdfc9b12/transformed/jetified-curtains-1.2.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/d68569e18b5134766d60544be9cabe50/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/d68569e18b5134766d60544be9cabe50/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/0e78eb01fe26c7dc98dcf9774f71e7d4/transformed/localbroadcastmanager-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.1.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/0e78eb01fe26c7dc98dcf9774f71e7d4/transformed/localbroadcastmanager-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/5f327894d4c0be4d55c88838c4acf3a4/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/5f327894d4c0be4d55c88838c4acf3a4/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/95ccdb0a38c6a9b03baddef815af1b53/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/95ccdb0a38c6a9b03baddef815af1b53/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f45a161cf6d209037342c631078d86cf/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/f45a161cf6d209037342c631078d86cf/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/cfc78c14aa47da6fa8237b8ef69bf5b8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/cfc78c14aa47da6fa8237b8ef69bf5b8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4c4e23f113a116fffd3245665ba0702a/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/4c4e23f113a116fffd3245665ba0702a/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8453a6c4de9b3b286a7bbaf7b2b1e62a/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/8453a6c4de9b3b286a7bbaf7b2b1e62a/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a044b6946e81c5bea46f9abbfaf15328/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a044b6946e81c5bea46f9abbfaf15328/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/1d5fa316b8c5ee72fd447502996ba4a4/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/1d5fa316b8c5ee72fd447502996ba4a4/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/99cb560e9968ac1daa5a00a799e26459/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/99cb560e9968ac1daa5a00a799e26459/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:dagger-lint-aar:2.51.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/59d53f57ae18ea904da39ff32da76668/transformed/jetified-dagger-lint-aar-2.51.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.51.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/59d53f57ae18ea904da39ff32da76668/transformed/jetified-dagger-lint-aar-2.51.1/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9df6d25432a1c9162816ce44a81737a0/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9df6d25432a1c9162816ce44a81737a0/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/cfc78c14aa47da6fa8237b8ef69bf5b8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/cfc78c14aa47da6fa8237b8ef69bf5b8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/45bc0465978ad7b1ba9e424f158a313e/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.buyhatke.coupons.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.buyhatke.coupons.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/a7124c08e04f1e5aefa0014e901af4a9/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9df6d25432a1c9162816ce44a81737a0/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9df6d25432a1c9162816ce44a81737a0/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/9df6d25432a1c9162816ce44a81737a0/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:30:17-78
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:25:5-80
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:25:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:26:5-81
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:26:22-78
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:29:5-77
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:29:22-74
+provider#leakcanary.internal.LeakCanaryFileProvider
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:32:9-40:20
+	android:grantUriPermissions
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:36:13-47
+	android:authorities
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:34:13-88
+	android:exported
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:35:13-37
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:33:13-70
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:37:13-39:66
+	android:resource
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:39:17-63
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:38:17-67
+activity#leakcanary.internal.activity.LeakActivity
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:42:9-73:20
+	android:label
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:46:13-71
+	android:exported
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:44:13-36
+	android:icon
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:45:13-52
+	android:theme
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:48:13-63
+	android:taskAffinity
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:47:13-76
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:43:13-69
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:*+data:mimeType:*/*+data:pathPattern:.*\\..*\\..*\\..*\\..*\\..*\\..*\\.hprof+data:pathPattern:.*\\..*\\..*\\..*\\..*\\..*\\.hprof+data:pathPattern:.*\\..*\\..*\\..*\\..*\\.hprof+data:pathPattern:.*\\..*\\..*\\..*\\.hprof+data:pathPattern:.*\\..*\\..*\\.hprof+data:pathPattern:.*\\..*\\.hprof+data:pathPattern:.*\\.hprof+data:scheme:content+data:scheme:file
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:49:13-72:29
+	android:label
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:49:28-81
+action#android.intent.action.VIEW
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:50:17-69
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:50:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:52:17-76
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:52:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:53:17-78
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:53:27-75
+data
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+	android:scheme
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:55:23-44
+activity-alias#leakcanary.internal.activity.LeakLauncherActivity
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:75:9-92:26
+	android:enabled
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:78:13-66
+	android:label
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:81:13-71
+	android:exported
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:79:13-36
+	android:targetActivity
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:82:13-79
+	android:icon
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:80:13-52
+	android:banner
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:77:13-59
+	android:theme
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:84:13-63
+	android:taskAffinity
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:83:13-76
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:76:13-77
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER+category:name:android.intent.category.LEANBACK_LAUNCHER
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:85:13-91:29
+category#android.intent.category.LEANBACK_LAUNCHER
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:90:17-86
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:90:27-83
+activity#leakcanary.internal.RequestPermissionActivity
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:94:9-100:68
+	android:label
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:98:13-82
+	android:excludeFromRecents
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:96:13-46
+	android:icon
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:97:13-52
+	android:theme
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:100:13-65
+	android:taskAffinity
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:99:13-76
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:95:13-73
+receiver#leakcanary.internal.NotificationReceiver
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:102:9-77
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/6911bbdcc9a0a0f5504cfc0b9182e702/transformed/jetified-leakcanary-android-core-2.14/AndroidManifest.xml:102:19-74
+provider#leakcanary.internal.MainProcessAppWatcherInstaller
+ADDED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84b4f2a023b73161a6157f28e6dda312/transformed/jetified-leakcanary-object-watcher-android-2.14/AndroidManifest.xml:8:9-12:40
+	android:enabled
+		ADDED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84b4f2a023b73161a6157f28e6dda312/transformed/jetified-leakcanary-object-watcher-android-2.14/AndroidManifest.xml:11:13-69
+	android:authorities
+		ADDED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84b4f2a023b73161a6157f28e6dda312/transformed/jetified-leakcanary-object-watcher-android-2.14/AndroidManifest.xml:10:13-72
+	android:exported
+		ADDED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84b4f2a023b73161a6157f28e6dda312/transformed/jetified-leakcanary-object-watcher-android-2.14/AndroidManifest.xml:12:13-37
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84b4f2a023b73161a6157f28e6dda312/transformed/jetified-leakcanary-object-watcher-android-2.14/AndroidManifest.xml:9:13-78
+provider#leakcanary.internal.PlumberInstaller
+ADDED from [com.squareup.leakcanary:plumber-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84916b0e200c6e455754fc0c7bd12dfb/transformed/jetified-plumber-android-2.14/AndroidManifest.xml:8:9-12:40
+	android:enabled
+		ADDED from [com.squareup.leakcanary:plumber-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84916b0e200c6e455754fc0c7bd12dfb/transformed/jetified-plumber-android-2.14/AndroidManifest.xml:11:13-69
+	android:authorities
+		ADDED from [com.squareup.leakcanary:plumber-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84916b0e200c6e455754fc0c7bd12dfb/transformed/jetified-plumber-android-2.14/AndroidManifest.xml:10:13-69
+	android:exported
+		ADDED from [com.squareup.leakcanary:plumber-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84916b0e200c6e455754fc0c7bd12dfb/transformed/jetified-plumber-android-2.14/AndroidManifest.xml:12:13-37
+	android:name
+		ADDED from [com.squareup.leakcanary:plumber-android:2.14] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/84916b0e200c6e455754fc0c7bd12dfb/transformed/jetified-plumber-android-2.14/AndroidManifest.xml:9:13-64
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/modili.deepak/.gradle/caches/8.11.1/transforms/78b3f882ef15502e551e3d574ecdfde6/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92

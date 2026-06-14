@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-mergeDebugResources-52:/layout/activity_home.xml",
+        "source": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-main-56:/layout/activity_home.xml"
+    },
+    {
+        "merged": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-mergeDebugResources-52:/layout/item_result_coupon.xml",
+        "source": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-main-56:/layout/item_result_coupon.xml"
+    },
+    {
+        "merged": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-mergeDebugResources-52:/layout/item_coupon_progress.xml",
+        "source": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-main-56:/layout/item_coupon_progress.xml"
+    },
+    {
+        "merged": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-mergeDebugResources-52:/layout/view_dismiss_zone.xml",
+        "source": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-main-56:/layout/view_dismiss_zone.xml"
+    },
+    {
+        "merged": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-mergeDebugResources-52:/layout/dialog_coupon_result.xml",
+        "source": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-main-56:/layout/dialog_coupon_result.xml"
+    },
+    {
+        "merged": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-mergeDebugResources-52:/layout/activity_browser.xml",
+        "source": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-main-56:/layout/activity_browser.xml"
+    },
+    {
+        "merged": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-mergeDebugResources-52:/layout/bottom_sheet_coupon_progress.xml",
+        "source": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-main-56:/layout/bottom_sheet_coupon_progress.xml"
+    },
+    {
+        "merged": "com.buyhatke.coupons.app-mergeDebugResources-52:/layout/item_coupon_progress.xml",
+        "source": "com.buyhatke.coupons.app-main-56:/layout/item_coupon_progress.xml"
+    },
+    {
+        "merged": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-mergeDebugResources-52:/layout/item_how_it_works_step.xml",
+        "source": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-main-56:/layout/item_how_it_works_step.xml"
+    },
+    {
+        "merged": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-mergeDebugResources-52:/layout/item_site_card.xml",
+        "source": "/Users/modili.deepak/.gradle/daemon/8.11.1/com.buyhatke.coupons.app-main-56:/layout/item_site_card.xml"
+    }
+]

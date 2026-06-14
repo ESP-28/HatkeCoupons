@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/space_32">
+
+        <!-- Drag handle -->
+        <View
+            android:layout_width="@dimen/bottom_sheet_drag_handle_width"
+            android:layout_height="@dimen/bottom_sheet_drag_handle_height"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/space_12"
+            android:background="@drawable/bg_drag_handle" />
+
+        <!-- Lottie confetti -->
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/lottie_confetti"
+            android:layout_width="@dimen/lottie_confetti_size"
+            android:layout_height="@dimen/lottie_confetti_size"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/space_8"
+            android:importantForAccessibility="no"
+            app:lottie_fileName="confetti.json"
+            app:lottie_autoPlay="false"
+            app:lottie_loop="false" />
+
+        <!-- Savings amount (count-up) -->
+        <LinearLayout
+            android:id="@+id/group_savings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_savings_amount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/coupon_success"
+                android:textSize="@dimen/result_savings_text_size"
+                android:contentDescription="@string/cd_savings_amount"
+                tools:text="You saved ₹200!" />
+
+            <TextView
+                android:id="@+id/tv_result_subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4"
+                android:text="@string/result_subtitle"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="@dimen/text_md"
+                android:alpha="0.7" />
+
+            <!-- Coupon code chip -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/result_coupon_chip_height"
+                android:layout_marginTop="@dimen/space_16"
+                android:background="@drawable/bg_coupon_chip"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/space_16">
+
+                <TextView
+                    android:id="@+id/tv_coupon_code"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:textColor="@color/hatke_orange"
+                    android:textSize="@dimen/text_base"
+                    android:textStyle="bold"
+                    tools:text="SAVE20" />
+
+                <ImageButton
+                    android:id="@+id/btn_copy_coupon"
+                    android:layout_width="@dimen/touch_target_min"
+                    android:layout_height="@dimen/touch_target_min"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/result_copy_code"
+                    android:src="@drawable/ic_copy"
+                    app:tint="@color/hatke_orange" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- No savings state -->
+        <TextView
+            android:id="@+id/tv_no_savings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginHorizontal="@dimen/space_24"
+            android:gravity="center"
+            android:text="@string/result_no_savings"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="@dimen/text_base"
+            android:visibility="gone" />
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/space_24"
+            android:layout_marginHorizontal="@dimen/space_16"
+            android:background="@color/color_divider" />
+
+        <!-- All applicable coupons header -->
+        <TextView
+            android:id="@+id/tv_all_coupons_header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/bottom_sheet_padding_horizontal"
+            android:layout_marginTop="@dimen/space_16"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/result_all_coupons"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="@dimen/text_base" />
+
+        <!-- Coupons list -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_result_coupons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_8"
+            android:nestedScrollingEnabled="false"
+            android:paddingHorizontal="@dimen/bottom_sheet_padding_horizontal"
+            tools:itemCount="3"
+            tools:listitem="@layout/item_result_coupon" />
+
+        <!-- CTA Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/bottom_sheet_padding_horizontal"
+            android:layout_marginTop="@dimen/space_24"
+            android:orientation="vertical">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_continue_shopping"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/result_continue_shopping"
+                style="@style/Widget.HatkeCoupons.Button" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_share_savings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8"
+                android:text="@string/result_share_savings"
+                style="@style/Widget.HatkeCoupons.Button.Outlined" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HatkeCoupons</string>
+    <string name="app_tagline">Never pay full price again</string>
+
+    <!-- Home -->
+    <string name="title_choose_store">Choose your store</string>
+    <string name="label_jabong">Jabong</string>
+    <string name="label_myntra">Myntra</string>
+    <string name="desc_jabong">Fashion &amp; Lifestyle</string>
+    <string name="desc_myntra">Fashion for Everyone</string>
+    <string name="how_it_works">How it works</string>
+    <string name="step_1_title">Browse &amp; Add to Cart</string>
+    <string name="step_1_desc">Shop on your favourite store and add items to your cart</string>
+    <string name="step_2_title">Tap the Bubble</string>
+    <string name="step_2_desc">Our magic bubble appears at checkout — tap it to find deals</string>
+    <string name="step_3_title">Save Automatically</string>
+    <string name="step_3_desc">We apply the best coupon and you save money instantly</string>
+
+    <!-- Browser -->
+    <string name="browser_loading">Loading…</string>
+    <string name="browser_error_title">Page could not load</string>
+    <string name="browser_error_message">Check your internet connection and try again.</string>
+    <string name="browser_retry">Retry</string>
+    <string name="browser_back">Navigate back</string>
+    <string name="browser_forward">Navigate forward</string>
+    <string name="browser_refresh">Refresh page</string>
+    <string name="browser_share">Share this page</string>
+
+    <!-- Overlay permission -->
+    <string name="overlay_permission_title">Allow Overlay Permission</string>
+    <string name="overlay_permission_message">HatkeCoupons needs to show a floating button at checkout pages to automatically find and apply the best coupon for you. Tap the toggle to allow \'Appear on top\'.</string>
+    <string name="overlay_permission_go_to_settings">Go to Settings</string>
+    <string name="overlay_permission_cancel">Not Now</string>
+    <string name="overlay_permission_denied_toast">Permission required to show coupon helper</string>
+
+    <!-- Floating bubble notification -->
+    <string name="notification_channel_id">hatke_bubble_channel</string>
+    <string name="notification_channel_name">Coupon Helper</string>
+    <string name="notification_channel_desc">Shows the floating coupon helper bubble at checkout pages</string>
+    <string name="notification_bubble_title">HatkeCoupons is active</string>
+    <string name="notification_bubble_text">Watching for checkout pages to find you the best deal</string>
+
+    <!-- Coupon progress bottom sheet -->
+    <string name="coupon_sheet_title">Finding Best Deals</string>
+    <string name="coupon_applying_format">Applying Coupons (%1$d/%2$d)</string>
+    <string name="coupon_best_so_far">Best so far: %1$s saves %2$s</string>
+    <string name="coupon_best_none">Checking coupons…</string>
+    <string name="coupon_state_trying">Trying…</string>
+    <string name="coupon_state_pending">Pending</string>
+    <string name="coupon_state_failed">Not applicable</string>
+
+    <!-- Coupon result dialog -->
+    <string name="result_title">You saved %1$s!</string>
+    <string name="result_subtitle">Best coupon applied automatically</string>
+    <string name="result_coupon_code">Coupon code</string>
+    <string name="result_all_coupons">All applicable coupons</string>
+    <string name="result_no_savings">No applicable coupons found for your cart</string>
+    <string name="result_continue_shopping">Continue Shopping</string>
+    <string name="result_share_savings">Share Savings</string>
+    <string name="result_copy_code">Copy code</string>
+    <string name="result_code_copied">Coupon code copied!</string>
+
+    <!-- Share template -->
+    <string name="share_savings_template">I saved %1$s using coupon %2$s on %3$s! Download HatkeCoupons to save more.</string>
+    <string name="share_title">Share your savings</string>
+
+    <!-- Error states -->
+    <string name="error_no_internet">No internet connection</string>
+    <string name="error_api_failed">Could not fetch coupons. Tap to retry.</string>
+    <string name="error_retry">Retry</string>
+
+    <!-- Content descriptions (Accessibility) -->
+    <string name="cd_app_logo">HatkeCoupons logo</string>
+    <string name="cd_jabong_logo">Jabong store logo</string>
+    <string name="cd_myntra_logo">Myntra store logo</string>
+    <string name="cd_floating_bubble">Tap to find and apply best coupon</string>
+    <string name="cd_dismiss_bubble">Drag here to dismiss coupon helper</string>
+    <string name="cd_coupon_success_icon">Coupon applied successfully</string>
+    <string name="cd_coupon_failed_icon">Coupon not applicable</string>
+    <string name="cd_coupon_pending_icon">Coupon pending</string>
+    <string name="cd_coupon_trying_icon">Applying coupon</string>
+    <string name="cd_close_dialog">Close</string>
+    <string name="cd_step_number">Step %1$d</string>
+    <string name="cd_back_button">Back</string>
+    <string name="cd_savings_amount">You saved %1$s</string>
+</resources>

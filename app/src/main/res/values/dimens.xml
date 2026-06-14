@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing system (4dp baseline grid) -->
+    <dimen name="space_2">2dp</dimen>
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+    <dimen name="space_40">40dp</dimen>
+    <dimen name="space_48">48dp</dimen>
+    <dimen name="space_56">56dp</dimen>
+    <dimen name="space_64">64dp</dimen>
+    <dimen name="space_80">80dp</dimen>
+
+    <!-- Typography -->
+    <dimen name="text_xs">10sp</dimen>
+    <dimen name="text_sm">12sp</dimen>
+    <dimen name="text_md">14sp</dimen>
+    <dimen name="text_base">16sp</dimen>
+    <dimen name="text_lg">18sp</dimen>
+    <dimen name="text_xl">20sp</dimen>
+    <dimen name="text_2xl">24sp</dimen>
+    <dimen name="text_3xl">30sp</dimen>
+    <dimen name="text_4xl">36sp</dimen>
+    <dimen name="text_5xl">48sp</dimen>
+
+    <!-- Cards -->
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_elevation_pressed">8dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+
+    <!-- Bottom sheet -->
+    <dimen name="bottom_sheet_corner_radius">24dp</dimen>
+    <dimen name="bottom_sheet_drag_handle_width">32dp</dimen>
+    <dimen name="bottom_sheet_drag_handle_height">4dp</dimen>
+    <dimen name="bottom_sheet_padding_horizontal">20dp</dimen>
+    <dimen name="bottom_sheet_padding_vertical">16dp</dimen>
+
+    <!-- Floating bubble -->
+    <dimen name="bubble_size">56dp</dimen>
+    <dimen name="bubble_icon_size">28dp</dimen>
+    <dimen name="bubble_elevation">8dp</dimen>
+    <dimen name="bubble_margin">16dp</dimen>
+    <dimen name="dismiss_zone_size">80dp</dimen>
+    <dimen name="dismiss_zone_bottom_margin">40dp</dimen>
+
+    <!-- Touch targets (min 48dp per accessibility guidelines) -->
+    <dimen name="touch_target_min">48dp</dimen>
+
+    <!-- Progress indicators -->
+    <dimen name="progress_circular_size">64dp</dimen>
+    <dimen name="progress_bar_height">4dp</dimen>
+
+    <!-- Home screen -->
+    <dimen name="home_logo_size">80dp</dimen>
+    <dimen name="home_logo_margin_top">48dp</dimen>
+    <dimen name="site_card_height">160dp</dimen>
+    <dimen name="site_logo_size">72dp</dimen>
+    <dimen name="step_icon_size">40dp</dimen>
+    <dimen name="step_number_size">24dp</dimen>
+
+    <!-- Result dialog -->
+    <dimen name="result_savings_text_size">40sp</dimen>
+    <dimen name="result_coupon_chip_height">40dp</dimen>
+    <dimen name="lottie_confetti_size">200dp</dimen>
+
+    <!-- Browser toolbar -->
+    <dimen name="browser_toolbar_height">56dp</dimen>
+    <dimen name="browser_progress_height">3dp</dimen>
+
+    <!-- Coupon item -->
+    <dimen name="coupon_item_height">64dp</dimen>
+    <dimen name="coupon_state_icon_size">24dp</dimen>
+</resources>

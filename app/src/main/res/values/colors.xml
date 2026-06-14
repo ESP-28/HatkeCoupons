@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="hatke_orange">#FF6F00</color>
+    <color name="hatke_orange_dark">#E65100</color>
+    <color name="hatke_orange_light">#FFA040</color>
+    <color name="hatke_teal">#00796B</color>
+    <color name="hatke_teal_dark">#004D40</color>
+
+    <!-- Light theme -->
+    <color name="color_primary">#FF6F00</color>
+    <color name="color_primary_dark">#E65100</color>
+    <color name="color_secondary">#00796B</color>
+    <color name="color_background">#FAFAFA</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_error">#D32F2F</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_on_secondary">#FFFFFF</color>
+    <color name="color_on_background">#212121</color>
+    <color name="color_on_surface">#212121</color>
+    <color name="color_text_primary">#212121</color>
+    <color name="color_text_secondary">#757575</color>
+    <color name="color_divider">#E0E0E0</color>
+    <color name="color_card_background">#FFFFFF</color>
+
+    <!-- Dark theme -->
+    <color name="color_primary_dark_theme">#FFA040</color>
+    <color name="color_background_dark">#121212</color>
+    <color name="color_surface_dark">#1E1E1E</color>
+    <color name="color_on_background_dark">#EEEEEE</color>
+    <color name="color_on_surface_dark">#EEEEEE</color>
+    <color name="color_text_primary_dark">#EEEEEE</color>
+    <color name="color_text_secondary_dark">#9E9E9E</color>
+    <color name="color_divider_dark">#2C2C2C</color>
+    <color name="color_card_background_dark">#2C2C2C</color>
+
+    <!-- Coupon states -->
+    <color name="coupon_success">#2E7D32</color>
+    <color name="coupon_success_bg">#E8F5E9</color>
+    <color name="coupon_failed">#C62828</color>
+    <color name="coupon_failed_bg">#FFEBEE</color>
+    <color name="coupon_trying">#E65100</color>
+    <color name="coupon_trying_bg">#FFF3E0</color>
+    <color name="coupon_pending">#757575</color>
+    <color name="coupon_pending_bg">#F5F5F5</color>
+
+    <!-- Overlay -->
+    <color name="bubble_background">#FF6F00</color>
+    <color name="dismiss_zone_background">#CC000000</color>
+    <color name="scrim">#80000000</color>
+
+    <!-- Shimmer -->
+    <color name="shimmer_base">#E0E0E0</color>
+    <color name="shimmer_highlight">#F5F5F5</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+</resources>

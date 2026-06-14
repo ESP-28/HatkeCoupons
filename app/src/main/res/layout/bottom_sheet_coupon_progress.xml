@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/space_24">
+
+    <!-- Drag handle -->
+    <View
+        android:layout_width="@dimen/bottom_sheet_drag_handle_width"
+        android:layout_height="@dimen/bottom_sheet_drag_handle_height"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/space_12"
+        android:background="@drawable/bg_drag_handle" />
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/space_16"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/coupon_sheet_title"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="@dimen/text_xl" />
+
+    <!-- Circular progress + percentage -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/space_20"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="@dimen/progress_circular_size"
+            android:layout_height="@dimen/progress_circular_size">
+
+            <ProgressBar
+                android:id="@+id/circular_progress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:indeterminate="false"
+                android:max="100"
+                android:progress="0"
+                android:progressTint="@color/hatke_orange"
+                android:progressBackgroundTint="@color/color_divider"
+                android:rotation="-90" />
+
+            <TextView
+                android:id="@+id/tv_progress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="@dimen/text_xs"
+                tools:text="3/12" />
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <!-- Linear progress bar -->
+    <ProgressBar
+        android:id="@+id/linear_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/progress_bar_height"
+        android:layout_marginHorizontal="@dimen/bottom_sheet_padding_horizontal"
+        android:layout_marginTop="@dimen/space_16"
+        android:max="100"
+        android:progressTint="@color/hatke_orange"
+        android:progressBackgroundTint="@color/color_divider" />
+
+    <!-- Coupon list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_coupons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_12"
+        android:maxHeight="300dp"
+        android:nestedScrollingEnabled="true"
+        android:paddingHorizontal="@dimen/bottom_sheet_padding_horizontal"
+        tools:itemCount="4"
+        tools:listitem="@layout/item_coupon_progress" />
+
+    <!-- Best so far sticky footer -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/bottom_sheet_padding_horizontal"
+        android:layout_marginTop="@dimen/space_16"
+        app:cardBackgroundColor="@color/coupon_success_bg"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/coupon_success"
+        app:strokeWidth="1dp">
+
+        <TextView
+            android:id="@+id/tv_best_so_far"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:padding="@dimen/space_12"
+            android:textColor="@color/coupon_success"
+            android:textSize="@dimen/text_base"
+            tools:text="Best so far: SAVE20 saves ₹200" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ShapeAppearance.HatkeCoupons.BottomSheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">@dimen/bottom_sheet_corner_radius</item>
+        <item name="cornerSizeTopRight">@dimen/bottom_sheet_corner_radius</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+    <style name="Theme.HatkeCoupons" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/color_primary_dark_theme</item>
+        <item name="colorPrimaryVariant">@color/hatke_orange</item>
+        <item name="colorSecondary">@color/hatke_teal</item>
+        <item name="colorSurface">@color/color_surface_dark</item>
+        <item name="android:colorBackground">@color/color_background_dark</item>
+        <item name="colorError">@color/color_error</item>
+        <item name="colorOnPrimary">@color/color_background_dark</item>
+        <item name="colorOnSecondary">@color/color_on_secondary</item>
+        <item name="colorOnSurface">@color/color_on_surface_dark</item>
+        <item name="colorOnBackground">@color/color_on_background_dark</item>
+        <item name="android:statusBarColor">@color/color_background_dark</item>
+        <item name="android:navigationBarColor">@color/color_background_dark</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="materialButtonStyle">@style/Widget.HatkeCoupons.Button</item>
+        <item name="bottomSheetDialogTheme">@style/Theme.HatkeCoupons.BottomSheet</item>
+    </style>
+    <style name="Theme.HatkeCoupons.BottomSheet" parent="Theme.Material3.Dark.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.HatkeCoupons.BottomSheet</item>
+        <item name="colorPrimary">@color/color_primary_dark_theme</item>
+    </style>
+    <style name="Theme.HatkeCoupons.Browser" parent="Theme.HatkeCoupons">
+        <item name="android:statusBarColor">@color/color_background_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.HatkeCoupons.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/color_background_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.HatkeCoupons</item>
+    </style>
+    <style name="Widget.HatkeCoupons.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="shapeAppearance">@style/ShapeAppearance.HatkeCoupons.BottomSheet</item>
+        <item name="android:elevation">16dp</item>
+    </style>
+    <style name="Widget.HatkeCoupons.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/color_primary_dark_theme</item>
+        <item name="android:textColor">@color/color_background_dark</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">@dimen/touch_target_min</item>
+    </style>
+    <style name="Widget.HatkeCoupons.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/color_primary_dark_theme</item>
+        <item name="android:textColor">@color/color_primary_dark_theme</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">@dimen/touch_target_min</item>
+    </style>
+    <style name="Widget.HatkeCoupons.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/color_primary_dark_theme</item>
+        <item name="android:minHeight">@dimen/touch_target_min</item>
+    </style>
+    <style name="Widget.HatkeCoupons.CouponChip" parent="Widget.Material3.Chip.Assist">
+        <item name="chipBackgroundColor">@color/color_card_background_dark</item>
+        <item name="android:textColor">@color/hatke_orange_light</item>
+        <item name="chipStrokeColor">@color/hatke_orange_light</item>
+        <item name="chipStrokeWidth">1dp</item>
+    </style>
+    <style name="Widget.HatkeCoupons.SiteCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="cardBackgroundColor">@color/color_card_background_dark</item>
+    </style>
+    <style name="Widget.HatkeCoupons.StepNumber" parent="">
+        <item name="android:background">@drawable/bg_step_number</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/color_background_dark</item>
+        <item name="android:textSize">@dimen/text_sm</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

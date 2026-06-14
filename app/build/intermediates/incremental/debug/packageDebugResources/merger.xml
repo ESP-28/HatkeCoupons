@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res"><file name="slide_in_right" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/anim/slide_in_right.xml" qualifiers="" type="anim"/><file name="slide_up_fade_in" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/anim/slide_up_fade_in.xml" qualifiers="" type="anim"/><file name="bg_drag_handle" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/bg_drag_handle.xml" qualifiers="" type="drawable"/><file name="ic_coupon_pending" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_coupon_pending.xml" qualifiers="" type="drawable"/><file name="ic_refresh" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_refresh.xml" qualifiers="" type="drawable"/><file name="ic_app_logo" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_app_logo.xml" qualifiers="" type="drawable"/><file name="ic_close" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_close.xml" qualifiers="" type="drawable"/><file name="ic_coupon_failed" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_coupon_failed.xml" qualifiers="" type="drawable"/><file name="ic_myntra" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_myntra.xml" qualifiers="" type="drawable"/><file name="ic_coupon_success" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_coupon_success.xml" qualifiers="" type="drawable"/><file name="ic_arrow_back" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_arrow_back.xml" qualifiers="" type="drawable"/><file name="ic_jabong" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_jabong.xml" qualifiers="" type="drawable"/><file name="bg_step_number" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/bg_step_number.xml" qualifiers="" type="drawable"/><file name="ic_shopping_bag" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_shopping_bag.xml" qualifiers="" type="drawable"/><file name="bg_coupon_chip" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/bg_coupon_chip.xml" qualifiers="" type="drawable"/><file name="ic_copy" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_copy.xml" qualifiers="" type="drawable"/><file name="ic_chevron_right" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_chevron_right.xml" qualifiers="" type="drawable"/><file name="ic_coupon_trying" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_coupon_trying.xml" qualifiers="" type="drawable"/><file name="bg_bubble" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/bg_bubble.xml" qualifiers="" type="drawable"/><file name="ic_splash_logo" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/drawable/ic_splash_logo.xml" qualifiers="" type="drawable"/><file name="view_dismiss_zone" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/layout/view_dismiss_zone.xml" qualifiers="" type="layout"/><file name="item_coupon_progress" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/layout/item_coupon_progress.xml" qualifiers="" type="layout"/><file name="dialog_coupon_result" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/layout/dialog_coupon_result.xml" qualifiers="" type="layout"/><file name="activity_home" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/layout/activity_home.xml" qualifiers="" type="layout"/><file name="item_site_card" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/layout/item_site_card.xml" qualifiers="" type="layout"/><file name="item_result_coupon" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/layout/item_result_coupon.xml" qualifiers="" type="layout"/><file name="bottom_sheet_coupon_progress" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/layout/bottom_sheet_coupon_progress.xml" qualifiers="" type="layout"/><file name="activity_browser" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/layout/activity_browser.xml" qualifiers="" type="layout"/><file name="item_how_it_works_step" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/layout/item_how_it_works_step.xml" qualifiers="" type="layout"/><file path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/values-night/themes.xml" qualifiers="night-v8"><style name="Theme.HatkeCoupons" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/color_primary_dark_theme</item>
+        <item name="colorPrimaryVariant">@color/hatke_orange</item>
+        <item name="colorSecondary">@color/hatke_teal</item>
+        <item name="colorSurface">@color/color_surface_dark</item>
+        <item name="android:colorBackground">@color/color_background_dark</item>
+        <item name="colorError">@color/color_error</item>
+        <item name="colorOnPrimary">@color/color_background_dark</item>
+        <item name="colorOnSecondary">@color/color_on_secondary</item>
+        <item name="colorOnSurface">@color/color_on_surface_dark</item>
+        <item name="colorOnBackground">@color/color_on_background_dark</item>
+        <item name="android:statusBarColor">@color/color_background_dark</item>
+        <item name="android:navigationBarColor">@color/color_background_dark</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="materialButtonStyle">@style/Widget.HatkeCoupons.Button</item>
+        <item name="bottomSheetDialogTheme">@style/Theme.HatkeCoupons.BottomSheet</item>
+    </style><style name="Theme.HatkeCoupons.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/color_background_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.HatkeCoupons</item>
+    </style><style name="Theme.HatkeCoupons.Browser" parent="Theme.HatkeCoupons">
+        <item name="android:statusBarColor">@color/color_background_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style><style name="Theme.HatkeCoupons.BottomSheet" parent="Theme.Material3.Dark.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.HatkeCoupons.BottomSheet</item>
+        <item name="colorPrimary">@color/color_primary_dark_theme</item>
+    </style><style name="Widget.HatkeCoupons.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="shapeAppearance">@style/ShapeAppearance.HatkeCoupons.BottomSheet</item>
+        <item name="android:elevation">16dp</item>
+    </style><style name="ShapeAppearance.HatkeCoupons.BottomSheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">@dimen/bottom_sheet_corner_radius</item>
+        <item name="cornerSizeTopRight">@dimen/bottom_sheet_corner_radius</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style><style name="Widget.HatkeCoupons.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/color_primary_dark_theme</item>
+        <item name="android:textColor">@color/color_background_dark</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">@dimen/touch_target_min</item>
+    </style><style name="Widget.HatkeCoupons.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/color_primary_dark_theme</item>
+        <item name="android:textColor">@color/color_primary_dark_theme</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">@dimen/touch_target_min</item>
+    </style><style name="Widget.HatkeCoupons.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/color_primary_dark_theme</item>
+        <item name="android:minHeight">@dimen/touch_target_min</item>
+    </style><style name="Widget.HatkeCoupons.SiteCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="cardBackgroundColor">@color/color_card_background_dark</item>
+    </style><style name="Widget.HatkeCoupons.StepNumber" parent="">
+        <item name="android:background">@drawable/bg_step_number</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/color_background_dark</item>
+        <item name="android:textSize">@dimen/text_sm</item>
+        <item name="android:textStyle">bold</item>
+    </style><style name="Widget.HatkeCoupons.CouponChip" parent="Widget.Material3.Chip.Assist">
+        <item name="chipBackgroundColor">@color/color_card_background_dark</item>
+        <item name="android:textColor">@color/hatke_orange_light</item>
+        <item name="chipStrokeColor">@color/hatke_orange_light</item>
+        <item name="chipStrokeWidth">1dp</item>
+    </style></file><file path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/values/colors.xml" qualifiers=""><color name="hatke_orange">#FF6F00</color><color name="hatke_orange_dark">#E65100</color><color name="hatke_orange_light">#FFA040</color><color name="hatke_teal">#00796B</color><color name="hatke_teal_dark">#004D40</color><color name="color_primary">#FF6F00</color><color name="color_primary_dark">#E65100</color><color name="color_secondary">#00796B</color><color name="color_background">#FAFAFA</color><color name="color_surface">#FFFFFF</color><color name="color_error">#D32F2F</color><color name="color_on_primary">#FFFFFF</color><color name="color_on_secondary">#FFFFFF</color><color name="color_on_background">#212121</color><color name="color_on_surface">#212121</color><color name="color_text_primary">#212121</color><color name="color_text_secondary">#757575</color><color name="color_divider">#E0E0E0</color><color name="color_card_background">#FFFFFF</color><color name="color_primary_dark_theme">#FFA040</color><color name="color_background_dark">#121212</color><color name="color_surface_dark">#1E1E1E</color><color name="color_on_background_dark">#EEEEEE</color><color name="color_on_surface_dark">#EEEEEE</color><color name="color_text_primary_dark">#EEEEEE</color><color name="color_text_secondary_dark">#9E9E9E</color><color name="color_divider_dark">#2C2C2C</color><color name="color_card_background_dark">#2C2C2C</color><color name="coupon_success">#2E7D32</color><color name="coupon_success_bg">#E8F5E9</color><color name="coupon_failed">#C62828</color><color name="coupon_failed_bg">#FFEBEE</color><color name="coupon_trying">#E65100</color><color name="coupon_trying_bg">#FFF3E0</color><color name="coupon_pending">#757575</color><color name="coupon_pending_bg">#F5F5F5</color><color name="bubble_background">#FF6F00</color><color name="dismiss_zone_background">#CC000000</color><color name="scrim">#80000000</color><color name="shimmer_base">#E0E0E0</color><color name="shimmer_highlight">#F5F5F5</color><color name="transparent">#00000000</color></file><file path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/values/dimens.xml" qualifiers=""><dimen name="space_2">2dp</dimen><dimen name="space_4">4dp</dimen><dimen name="space_8">8dp</dimen><dimen name="space_12">12dp</dimen><dimen name="space_16">16dp</dimen><dimen name="space_20">20dp</dimen><dimen name="space_24">24dp</dimen><dimen name="space_32">32dp</dimen><dimen name="space_40">40dp</dimen><dimen name="space_48">48dp</dimen><dimen name="space_56">56dp</dimen><dimen name="space_64">64dp</dimen><dimen name="space_80">80dp</dimen><dimen name="text_xs">10sp</dimen><dimen name="text_sm">12sp</dimen><dimen name="text_md">14sp</dimen><dimen name="text_base">16sp</dimen><dimen name="text_lg">18sp</dimen><dimen name="text_xl">20sp</dimen><dimen name="text_2xl">24sp</dimen><dimen name="text_3xl">30sp</dimen><dimen name="text_4xl">36sp</dimen><dimen name="text_5xl">48sp</dimen><dimen name="card_corner_radius">16dp</dimen><dimen name="card_elevation">4dp</dimen><dimen name="card_elevation_pressed">8dp</dimen><dimen name="card_padding">20dp</dimen><dimen name="bottom_sheet_corner_radius">24dp</dimen><dimen name="bottom_sheet_drag_handle_width">32dp</dimen><dimen name="bottom_sheet_drag_handle_height">4dp</dimen><dimen name="bottom_sheet_padding_horizontal">20dp</dimen><dimen name="bottom_sheet_padding_vertical">16dp</dimen><dimen name="bubble_size">56dp</dimen><dimen name="bubble_icon_size">28dp</dimen><dimen name="bubble_elevation">8dp</dimen><dimen name="bubble_margin">16dp</dimen><dimen name="dismiss_zone_size">80dp</dimen><dimen name="dismiss_zone_bottom_margin">40dp</dimen><dimen name="touch_target_min">48dp</dimen><dimen name="progress_circular_size">64dp</dimen><dimen name="progress_bar_height">4dp</dimen><dimen name="home_logo_size">80dp</dimen><dimen name="home_logo_margin_top">48dp</dimen><dimen name="site_card_height">160dp</dimen><dimen name="site_logo_size">72dp</dimen><dimen name="step_icon_size">40dp</dimen><dimen name="step_number_size">24dp</dimen><dimen name="result_savings_text_size">40sp</dimen><dimen name="result_coupon_chip_height">40dp</dimen><dimen name="lottie_confetti_size">200dp</dimen><dimen name="browser_toolbar_height">56dp</dimen><dimen name="browser_progress_height">3dp</dimen><dimen name="coupon_item_height">64dp</dimen><dimen name="coupon_state_icon_size">24dp</dimen></file><file path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/values/themes.xml" qualifiers=""><style name="Theme.HatkeCoupons" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorPrimaryVariant">@color/color_primary_dark</item>
+        <item name="colorSecondary">@color/color_secondary</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="android:colorBackground">@color/color_background</item>
+        <item name="colorError">@color/color_error</item>
+        <item name="colorOnPrimary">@color/color_on_primary</item>
+        <item name="colorOnSecondary">@color/color_on_secondary</item>
+        <item name="colorOnSurface">@color/color_on_surface</item>
+        <item name="colorOnBackground">@color/color_on_background</item>
+        <item name="android:statusBarColor">@color/color_primary</item>
+        <item name="android:navigationBarColor">@color/color_background</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="materialButtonStyle">@style/Widget.HatkeCoupons.Button</item>
+        <item name="bottomSheetDialogTheme">@style/Theme.HatkeCoupons.BottomSheet</item>
+    </style><style name="Theme.HatkeCoupons.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/color_primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.HatkeCoupons</item>
+    </style><style name="Theme.HatkeCoupons.Browser" parent="Theme.HatkeCoupons">
+        <item name="android:statusBarColor">@color/color_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style><style name="Theme.HatkeCoupons.BottomSheet" parent="Theme.Material3.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.HatkeCoupons.BottomSheet</item>
+        <item name="colorPrimary">@color/color_primary</item>
+    </style><style name="Widget.HatkeCoupons.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="shapeAppearance">@style/ShapeAppearance.HatkeCoupons.BottomSheet</item>
+        <item name="android:elevation">16dp</item>
+    </style><style name="ShapeAppearance.HatkeCoupons.BottomSheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">@dimen/bottom_sheet_corner_radius</item>
+        <item name="cornerSizeTopRight">@dimen/bottom_sheet_corner_radius</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style><style name="Widget.HatkeCoupons.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/color_primary</item>
+        <item name="android:textColor">@color/color_on_primary</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">@dimen/touch_target_min</item>
+    </style><style name="Widget.HatkeCoupons.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/color_primary</item>
+        <item name="android:textColor">@color/color_primary</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">@dimen/touch_target_min</item>
+    </style><style name="Widget.HatkeCoupons.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/color_primary</item>
+        <item name="android:minHeight">@dimen/touch_target_min</item>
+    </style><style name="Widget.HatkeCoupons.SiteCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="cardBackgroundColor">@color/color_card_background</item>
+    </style><style name="Widget.HatkeCoupons.StepNumber" parent="">
+        <item name="android:background">@drawable/bg_step_number</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/color_on_primary</item>
+        <item name="android:textSize">@dimen/text_sm</item>
+        <item name="android:textStyle">bold</item>
+    </style><style name="Widget.HatkeCoupons.CouponChip" parent="Widget.Material3.Chip.Assist">
+        <item name="chipBackgroundColor">@color/coupon_trying_bg</item>
+        <item name="android:textColor">@color/coupon_trying</item>
+        <item name="chipStrokeColor">@color/coupon_trying</item>
+        <item name="chipStrokeWidth">1dp</item>
+    </style></file><file path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/values/strings.xml" qualifiers=""><string name="app_name">HatkeCoupons</string><string name="app_tagline">Never pay full price again</string><string name="title_choose_store">Choose your store</string><string name="label_jabong">Jabong</string><string name="label_myntra">Myntra</string><string name="desc_jabong">Fashion &amp; Lifestyle</string><string name="desc_myntra">Fashion for Everyone</string><string name="how_it_works">How it works</string><string name="step_1_title">Browse &amp; Add to Cart</string><string name="step_1_desc">Shop on your favourite store and add items to your cart</string><string name="step_2_title">Tap the Bubble</string><string name="step_2_desc">Our magic bubble appears at checkout — tap it to find deals</string><string name="step_3_title">Save Automatically</string><string name="step_3_desc">We apply the best coupon and you save money instantly</string><string name="browser_loading">Loading…</string><string name="browser_error_title">Page could not load</string><string name="browser_error_message">Check your internet connection and try again.</string><string name="browser_retry">Retry</string><string name="browser_back">Navigate back</string><string name="browser_forward">Navigate forward</string><string name="browser_refresh">Refresh page</string><string name="browser_share">Share this page</string><string name="overlay_permission_title">Allow Overlay Permission</string><string name="overlay_permission_message">HatkeCoupons needs to show a floating button at checkout pages to automatically find and apply the best coupon for you. Tap the toggle to allow \'Appear on top\'.</string><string name="overlay_permission_go_to_settings">Go to Settings</string><string name="overlay_permission_cancel">Not Now</string><string name="overlay_permission_denied_toast">Permission required to show coupon helper</string><string name="notification_channel_id">hatke_bubble_channel</string><string name="notification_channel_name">Coupon Helper</string><string name="notification_channel_desc">Shows the floating coupon helper bubble at checkout pages</string><string name="notification_bubble_title">HatkeCoupons is active</string><string name="notification_bubble_text">Watching for checkout pages to find you the best deal</string><string name="coupon_sheet_title">Finding Best Deals</string><string name="coupon_applying_format">Applying Coupons (%1$d/%2$d)</string><string name="coupon_best_so_far">Best so far: %1$s saves %2$s</string><string name="coupon_best_none">Checking coupons…</string><string name="coupon_state_trying">Trying…</string><string name="coupon_state_pending">Pending</string><string name="coupon_state_failed">Not applicable</string><string name="result_title">You saved %1$s!</string><string name="result_subtitle">Best coupon applied automatically</string><string name="result_coupon_code">Coupon code</string><string name="result_all_coupons">All applicable coupons</string><string name="result_no_savings">No applicable coupons found for your cart</string><string name="result_continue_shopping">Continue Shopping</string><string name="result_share_savings">Share Savings</string><string name="result_copy_code">Copy code</string><string name="result_code_copied">Coupon code copied!</string><string name="share_savings_template">I saved %1$s using coupon %2$s on %3$s! Download HatkeCoupons to save more.</string><string name="share_title">Share your savings</string><string name="error_no_internet">No internet connection</string><string name="error_api_failed">Could not fetch coupons. Tap to retry.</string><string name="error_retry">Retry</string><string name="cd_app_logo">HatkeCoupons logo</string><string name="cd_jabong_logo">Jabong store logo</string><string name="cd_myntra_logo">Myntra store logo</string><string name="cd_floating_bubble">Tap to find and apply best coupon</string><string name="cd_dismiss_bubble">Drag here to dismiss coupon helper</string><string name="cd_coupon_success_icon">Coupon applied successfully</string><string name="cd_coupon_failed_icon">Coupon not applicable</string><string name="cd_coupon_pending_icon">Coupon pending</string><string name="cd_coupon_trying_icon">Applying coupon</string><string name="cd_close_dialog">Close</string><string name="cd_step_number">Step %1$d</string><string name="cd_back_button">Back</string><string name="cd_savings_amount">You saved %1$s</string></file><file name="network_security_config" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/xml/network_security_config.xml" qualifiers="" type="xml"/><file name="ic_launcher" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher_round" path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" qualifiers="anydpi-v26" type="mipmap"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/build/generated/res/resValues/debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/modili.deepak/Documents/GitHub/HatkeCoupons/app/build/generated/res/resValues/debug"/></dataSet><mergedItems/></merger>

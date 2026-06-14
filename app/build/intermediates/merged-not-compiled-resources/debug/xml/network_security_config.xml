@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Allow plain HTTP only for the coupon API domain.
+    All other traffic remains HTTPS-only (the default).
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">coupons.buyhatke.com</domain>
+    </domain-config>
+</network-security-config>
